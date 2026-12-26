@@ -359,21 +359,8 @@ The class is organized in a series of seminars proposed by researchers in the fi
 &lt;p&gt;Session 2: 40% attendance, 60% CCTP2 (ASR Practical + Paper Reading) (makeup)&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>3D Audio</title><link>https://marcevrard.github.io/courses/3d-audio/</link><pubDate>Sun, 01 Jan 2012 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/3d-audio/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 2 CS-Master (TC-2)&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Theoretical and practical material for the Fundamentals of Virtual and Augmented Reality class (TC2, Master 2 Research in Human-Computer Interaction).&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
+&lt;p&gt;Part of the Fundamentals of Virtual and Augmented Reality class (TC2, Master 2 Research in Human-Computer Interaction).
+The course files are no longer available online.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="pure-data-practical-instruction-2012"&gt;
 practical instruction (2012)&lt;/h2&gt;
@@ -412,50 +399,11 @@ To use a variable in Pd you can use the function &lt;code&gt;r&lt;/code&gt; (whi
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Good luck to you all!&lt;/p&gt;</description></item><item><title>C++</title><link>https://marcevrard.github.io/courses/cpp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/cpp/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 4 CS-Engineers (ET-4)&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Practicals and project presentation PDF files for the 2014-2015 Polytech’ Paris-Sud Et4 info class.&lt;/p&gt;
+&lt;p&gt;Practicals and project of the 2014–2015 Polytech’ Paris-Sud Et4 info class.
+The course files are no longer available online.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Audio Signal Processing</title><link>https://marcevrard.github.io/courses/audio-dsp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/audio-dsp/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 5 CS-Engineers (ET-5)&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Theoretical and practical material files for the 2014-2015 Polytech’ Paris-Sud Et5 Audio signal processing class.
-They are under the IPython Notebook 2 format.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description></item></channel></rss>
+&lt;p&gt;Lectures and practicals of the 2014–2015 Polytech’ Paris-Sud Et5 Audio signal processing class, written as IPython notebooks.
+The course files are no longer available online.&lt;/p&gt;</description></item></channel></rss>
