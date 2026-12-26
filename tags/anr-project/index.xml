@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>ANR Project | Marc Evrard</title><link>https://marcevrard.github.io/tags/anr-project/</link><atom:link href="https://marcevrard.github.io/tags/anr-project/index.xml" rel="self" type="application/rss+xml"/><description>ANR Project</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>ANR Project</title><link>https://marcevrard.github.io/tags/anr-project/</link></image><item><title>VERS: Vocal Effort from Recognition to Synthesis</title><link>https://marcevrard.github.io/projects/vers/</link><pubDate>Fri, 01 Dec 2023 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/vers/</guid><description>&lt;p&gt;VERS is a project funded by the French National Research Agency (ANR), under grant
+.
+I coordinate the project, and the partners are LISN and GIPSA-lab.&lt;/p&gt;
+&lt;p&gt;Vocal effort is a major source of variability in speech production.
+One of its main products is a change in &lt;em&gt;voice strength&lt;/em&gt;.
+Voice strength is the sound pressure level produced by a speaker, measured in free field at one meter in front of the mouth.
+Most recordings lose this level, because the recording chain is not calibrated.
+However, listeners can estimate the original voice strength from the spectral characteristics of the signal.&lt;/p&gt;
+&lt;p&gt;The project has two aims:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;estimate voice strength in corpora that were not calibrated, such as broadcast recordings and spontaneous speech;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;modify, by speech synthesis, the acoustic characteristics linked with voice strength.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Summary adapted from the
+.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>VOLI: Voices from Online Labour</title><link>https://marcevrard.github.io/projects/voli/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/voli/</guid><description>&lt;p&gt;VOLI (&lt;em&gt;Voices from Online Labour: Inequalities in digital earning activities across countries&lt;/em&gt;) is a project funded by the French National Research Agency (ANR), under grant
+.
+It is coordinated by Paola Tubaro (CREST), and LISN is one of the partners.&lt;/p&gt;
+&lt;p&gt;Digital labor platforms match clients with workers for one-off tasks, without any long-term commitment.
+Gaps related to gender, race, and other factors persist on these platforms.
+The project studies the link between platform work and social inequalities, with methods from sociology and large-scale corpus linguistics.&lt;/p&gt;
+&lt;p&gt;Speech technology contributes to the project in two ways:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;language corpora are enriched with metadata from sociological surveys, to study the factors that drive speech variation;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;new tools for automatic transcription are built and tested.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Summary adapted from the
+.
+See also the
+(in French).&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Autogramm: Induction of Descriptive Grammars from Annotated Corpora</title><link>https://marcevrard.github.io/projects/autogramm/</link><pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/autogramm/</guid><description>&lt;p&gt;Autogramm is a project funded by the French National Research Agency (ANR), under grant
+.
+It is coordinated by Sylvain Kahane (MoDyCo), and LISN is one of the partners.&lt;/p&gt;
+&lt;p&gt;The project aims to automate, as far as possible, the extraction of descriptive grammars from annotated corpora, for linguistic and typological studies.
+These descriptions contain quantitative information on each observation, with examples from the corpus.
+The project also promotes the development of treebanks for under-resourced languages.&lt;/p&gt;
+&lt;p&gt;Our contributions concern the interface between syntax and prosody in Nigerian Pidgin:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;an
+, presented at LREC-COLING 2024;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;a
+to explore this interface, presented with the treebank at TALN 2024.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Summary adapted from the
+and the
+.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>DIPVAR: Digital Investigation of Phonetic Variation</title><link>https://marcevrard.github.io/projects/dipvar/</link><pubDate>Tue, 01 Feb 2022 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/dipvar/</guid><description>&lt;p&gt;DIPVAR (&lt;em&gt;Digital investigation of phonetic variation: large-scale multilingual modeling of lenition and fortition&lt;/em&gt;) is a project funded by the French National Research Agency (ANR), under grant
+.
+It started in February 2022 for 48 months, coordinated by Ioana Vasilescu (LISN).&lt;/p&gt;
+&lt;p&gt;The project studies the weakening (&lt;em&gt;lenition&lt;/em&gt;) and the strengthening (&lt;em&gt;fortition&lt;/em&gt;) of consonants in several languages.
+Both are patterns of variation in present-day speech, and both are also sound changes in the history of languages.
+The project thus uses the variation observed today to understand past changes and to make assumptions about future ones.
+It combines acoustic, prosodic, and typological descriptions with methods from speech recognition and machine learning.&lt;/p&gt;
+&lt;p&gt;With Anisia Popescu, Lori Lamel, and Ioana Vasilescu, we studied the
+, in words such as &lt;em&gt;livre&lt;/em&gt; and &lt;em&gt;votre&lt;/em&gt;.
+We used forced alignment on two large corpora, with 14,167 tokens of /r/ from over 390 speakers.
+The following sound, the speaker&amp;rsquo;s age, and the speaking style have a significant effect on the deletion, whereas gender has none.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Summary adapted from the
+.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

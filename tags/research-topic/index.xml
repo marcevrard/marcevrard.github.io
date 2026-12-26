@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Research Topic | Marc Evrard</title><link>https://marcevrard.github.io/tags/research-topic/</link><atom:link href="https://marcevrard.github.io/tags/research-topic/index.xml" rel="self" type="application/rss+xml"/><description>Research Topic</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>Research Topic</title><link>https://marcevrard.github.io/tags/research-topic/</link></image><item><title>Music Information Retrieval and Singing Voice Analysis</title><link>https://marcevrard.github.io/projects/music-and-singing-voice/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/music-and-singing-voice/</guid><description>&lt;p&gt;Music information retrieval (MIR) develops methods to extract information from music recordings.
+My work in this field applies signal processing and machine learning to music and to the singing voice.&lt;/p&gt;
+&lt;h2 id="music-source-separation"&gt;Music source separation&lt;/h2&gt;
+&lt;p&gt;Music source separation decomposes a mixture into its sources, traditionally vocals, drums, bass, and others.
+The strongest systems process the entire recording, whereas karaoke or the remixing of broadcast music need a short latency.
+With Dylan Sechet and Matthieu Kowalski, we show that
+without retraining, with a latency as low as 23 ms.&lt;/p&gt;
+&lt;h2 id="audio-effects"&gt;Audio effects&lt;/h2&gt;
+&lt;p&gt;An audio effect leaves a trace in the recording, from which its parameters can be estimated.
+We use simulation-based inference to
+from its impulse response.&lt;/p&gt;
+&lt;h2 id="singing-voice-analysis"&gt;Singing voice analysis&lt;/h2&gt;
+&lt;p&gt;Speech and singing share the same vocal apparatus, and singers control pitch, intensity, and voice quality deliberately.
+Methods developed for expressive speech are thus a starting point for the study of singing.&lt;/p&gt;</description></item></channel></rss>

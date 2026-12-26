@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Phonetics | Marc Evrard</title><link>https://marcevrard.github.io/tags/phonetics/</link><atom:link href="https://marcevrard.github.io/tags/phonetics/index.xml" rel="self" type="application/rss+xml"/><description>Phonetics</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Feb 2022 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>Phonetics</title><link>https://marcevrard.github.io/tags/phonetics/</link></image><item><title>DIPVAR: Digital Investigation of Phonetic Variation</title><link>https://marcevrard.github.io/projects/dipvar/</link><pubDate>Tue, 01 Feb 2022 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/dipvar/</guid><description>&lt;p&gt;DIPVAR (&lt;em&gt;Digital investigation of phonetic variation: large-scale multilingual modeling of lenition and fortition&lt;/em&gt;) is a project funded by the French National Research Agency (ANR), under grant
+.
+It started in February 2022 for 48 months, coordinated by Ioana Vasilescu (LISN).&lt;/p&gt;
+&lt;p&gt;The project studies the weakening (&lt;em&gt;lenition&lt;/em&gt;) and the strengthening (&lt;em&gt;fortition&lt;/em&gt;) of consonants in several languages.
+Both are patterns of variation in present-day speech, and both are also sound changes in the history of languages.
+The project thus uses the variation observed today to understand past changes and to make assumptions about future ones.
+It combines acoustic, prosodic, and typological descriptions with methods from speech recognition and machine learning.&lt;/p&gt;
+&lt;p&gt;With Anisia Popescu, Lori Lamel, and Ioana Vasilescu, we studied the
+, in words such as &lt;em&gt;livre&lt;/em&gt; and &lt;em&gt;votre&lt;/em&gt;.
+We used forced alignment on two large corpora, with 14,167 tokens of /r/ from over 390 speakers.
+The following sound, the speaker&amp;rsquo;s age, and the speaking style have a significant effect on the deletion, whereas gender has none.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Summary adapted from the
+.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

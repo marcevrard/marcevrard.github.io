@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Vocal Effort | Marc Evrard</title><link>https://marcevrard.github.io/tags/vocal-effort/</link><atom:link href="https://marcevrard.github.io/tags/vocal-effort/index.xml" rel="self" type="application/rss+xml"/><description>Vocal Effort</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 01 Dec 2023 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>Vocal Effort</title><link>https://marcevrard.github.io/tags/vocal-effort/</link></image><item><title>VERS: Vocal Effort from Recognition to Synthesis</title><link>https://marcevrard.github.io/projects/vers/</link><pubDate>Fri, 01 Dec 2023 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/vers/</guid><description>&lt;p&gt;VERS is a project funded by the French National Research Agency (ANR), under grant
+.
+I coordinate the project, and the partners are LISN and GIPSA-lab.&lt;/p&gt;
+&lt;p&gt;Vocal effort is a major source of variability in speech production.
+One of its main products is a change in &lt;em&gt;voice strength&lt;/em&gt;.
+Voice strength is the sound pressure level produced by a speaker, measured in free field at one meter in front of the mouth.
+Most recordings lose this level, because the recording chain is not calibrated.
+However, listeners can estimate the original voice strength from the spectral characteristics of the signal.&lt;/p&gt;
+&lt;p&gt;The project has two aims:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;estimate voice strength in corpora that were not calibrated, such as broadcast recordings and spontaneous speech;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;modify, by speech synthesis, the acoustic characteristics linked with voice strength.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Summary adapted from the
+.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

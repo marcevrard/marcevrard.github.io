@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Archive | Marc Evrard</title><link>https://marcevrard.github.io/tags/archive/</link><atom:link href="https://marcevrard.github.io/tags/archive/index.xml" rel="self" type="application/rss+xml"/><description>Archive</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Sep 2014 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>Archive</title><link>https://marcevrard.github.io/tags/archive/</link></image><item><title>3D Audio</title><link>https://marcevrard.github.io/courses/3d-audio/</link><pubDate>Sun, 01 Jan 2012 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/3d-audio/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 2 CS-Master (TC-2)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Theoretical and practical material for the Fundamentals of Virtual and Augmented Reality class (TC2, Master 2 Research in Human-Computer Interaction).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="pure-data-practical-instruction-2012"&gt;
+practical instruction (2012)&lt;/h2&gt;
+&lt;p&gt;Here is the binaural mixing program to complete.
+Try to finish it for this Thursday, before the next practical.
+Please feel free to contact me through email if you have any questions.&lt;/p&gt;
+&lt;p&gt;I also included a WAV file of an audio example to be processed.
+It is a voice that I recorded some years ago.
+The recording is completely raw without any effect.
+You can use any kind of other sounds that you wish as long as it is a mono wave file without effects.&lt;/p&gt;
+&lt;h3 id="some-information"&gt;Some information&lt;/h3&gt;
+&lt;p&gt;Stages (1), (2) and (3) are finalized.
+You just need to add a stage (4), which will handle the filtering.&lt;/p&gt;
+&lt;p&gt;You should first use a function to read the arraySrc, like &lt;code&gt;tabplay~&lt;/code&gt;.
+To apply the filter you have to use a convolution.
+You may apply it in the time or the frequency domain.
+The frequency domain is usually more efficient as it allows the use of the FFT (Fast Fourier Transform).
+Although &lt;code&gt;FIR~&lt;/code&gt; is chiefly designed to apply a Finite Impulse Response filter, it is also capable of applying a simple FFT convolution efficiently.&lt;/p&gt;
+&lt;p&gt;An important point is that HRTF does not provide the intensity decrease with the distance following the
+.
+You should then use the &lt;code&gt;dist_m&lt;/code&gt; variable from the stage (2) to apply this effect in the stage (4).
+To use a variable in Pd you can use the function &lt;code&gt;r&lt;/code&gt; (which stands for &amp;ldquo;receive&amp;rdquo;) followed by the variable name.&lt;/p&gt;
+&lt;p&gt;The last stage should be a &lt;code&gt;dac~&lt;/code&gt; module to transmit the sound to your audio interface.&lt;/p&gt;
+&lt;p&gt;Don&amp;rsquo;t forget to tick the &lt;code&gt;compute audio&lt;/code&gt; option in the main application window to hear some sound.&lt;/p&gt;
+&lt;p&gt;These explanations are rather long, but the stage (4) is rather small and straightforward if you follow these steps.&lt;/p&gt;
+&lt;h3 id="extra"&gt;Extra&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;If you wish to observe the shape of the HRTF (HRIR actually) file, you can use Audacity to import it:&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;File&lt;/code&gt; &amp;gt; &lt;code&gt;Import&lt;/code&gt; &amp;gt; &lt;code&gt;Raw Data...&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Use: 32 bit float; Little-endian; mono; 16 bytes offset; 44100 sample rate&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Good luck to you all!&lt;/p&gt;</description></item><item><title>C++</title><link>https://marcevrard.github.io/courses/cpp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/cpp/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 4 CS-Engineers (ET-4)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Practicals and project presentation PDF files for the 2014-2015 Polytech’ Paris-Sud Et4 info class.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Audio Signal Processing</title><link>https://marcevrard.github.io/courses/audio-dsp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/audio-dsp/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 5 CS-Engineers (ET-5)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Theoretical and practical material files for the 2014-2015 Polytech’ Paris-Sud Et5 Audio signal processing class.
+They are under the IPython Notebook 2 format.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

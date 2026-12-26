@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Prosody | Marc Evrard</title><link>https://marcevrard.github.io/tags/prosody/</link><atom:link href="https://marcevrard.github.io/tags/prosody/index.xml" rel="self" type="application/rss+xml"/><description>Prosody</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 01 Jan 2022 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>Prosody</title><link>https://marcevrard.github.io/tags/prosody/</link></image><item><title>Autogramm: Induction of Descriptive Grammars from Annotated Corpora</title><link>https://marcevrard.github.io/projects/autogramm/</link><pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/projects/autogramm/</guid><description>&lt;p&gt;Autogramm is a project funded by the French National Research Agency (ANR), under grant
+.
+It is coordinated by Sylvain Kahane (MoDyCo), and LISN is one of the partners.&lt;/p&gt;
+&lt;p&gt;The project aims to automate, as far as possible, the extraction of descriptive grammars from annotated corpora, for linguistic and typological studies.
+These descriptions contain quantitative information on each observation, with examples from the corpus.
+The project also promotes the development of treebanks for under-resourced languages.&lt;/p&gt;
+&lt;p&gt;Our contributions concern the interface between syntax and prosody in Nigerian Pidgin:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;an
+, presented at LREC-COLING 2024;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;a
+to explore this interface, presented with the treebank at TALN 2024.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;Summary adapted from the
+and the
+.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>
