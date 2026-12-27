@@ -2,7 +2,7 @@
 My work in this field applies signal processing and machine learning to music and to the singing voice.&lt;/p&gt;
 &lt;h2 id="music-source-separation"&gt;Music source separation&lt;/h2&gt;
 &lt;p&gt;Music source separation decomposes a mixture into its sources, traditionally vocals, drums, bass, and others.
-The strongest systems process the entire recording, whereas karaoke or the remixing of broadcast music need a short latency.
+The strongest systems process the entire recording, whereas karaoke or the remixing of broadcast music needs low latency.
 With Dylan Sechet and Matthieu Kowalski, we show that
 without retraining, with a latency as low as 23 ms.&lt;/p&gt;
 &lt;h2 id="audio-effects"&gt;Audio effects&lt;/h2&gt;
@@ -11,4 +11,6 @@ We use simulation-based inference to
 from its impulse response.&lt;/p&gt;
 &lt;h2 id="singing-voice-analysis"&gt;Singing voice analysis&lt;/h2&gt;
 &lt;p&gt;Speech and singing share the same vocal apparatus, and singers control pitch, intensity, and voice quality deliberately.
-Methods developed for expressive speech are thus a starting point for the study of singing.&lt;/p&gt;</description></item></channel></rss>
+Source-filter separation decomposes a voice into the source, produced by the vocal folds, and the filter, formed by the vocal tract.
+It helps determine whether a change in timbre comes from the vocal folds or from the vocal tract.
+Because speech and singing share this mechanism, methods developed for expressive speech could be useful for studying singing.&lt;/p&gt;</description></item></channel></rss>
