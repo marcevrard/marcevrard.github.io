@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Archive | Marc Evrard</title><link>https://marcevrard.github.io/tags/archive/</link><atom:link href="https://marcevrard.github.io/tags/archive/index.xml" rel="self" type="application/rss+xml"/><description>Archive</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Sep 2014 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>Archive</title><link>https://marcevrard.github.io/tags/archive/</link></image><item><title>3D Audio</title><link>https://marcevrard.github.io/courses/3d-audio/</link><pubDate>Sun, 01 Jan 2012 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/3d-audio/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 2 CS-Master (TC-2)&lt;/em&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Archive | Marc Evrard</title><link>https://marcevrard.github.io/tags/archive/</link><atom:link href="https://marcevrard.github.io/tags/archive/index.xml" rel="self" type="application/rss+xml"/><description>Archive</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Sep 2014 00:00:00 +0000</lastBuildDate><image><url>https://marcevrard.github.io/media/icon.svg</url><title>Archive</title><link>https://marcevrard.github.io/tags/archive/</link></image><item><title>3D Audio</title><link>https://marcevrard.github.io/courses/3d-audio/</link><pubDate>Sun, 01 Jan 2012 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/3d-audio/</guid><description>&lt;p&gt;&lt;em&gt;Université Paris-Sud — Year 2 CS-Master (TC-2)&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Part of the Fundamentals of Virtual and Augmented Reality class (TC2, Master 2 Research in Human-Computer Interaction).
 The course files are no longer available online.&lt;/p&gt;
 &lt;hr&gt;
@@ -38,12 +38,12 @@ To use a variable in Pd you can use the function &lt;code&gt;r&lt;/code&gt; (whi
 &lt;p&gt;Use: 32 bit float; Little-endian; mono; 16 bytes offset; 44100 sample rate&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Good luck to you all!&lt;/p&gt;</description></item><item><title>C++</title><link>https://marcevrard.github.io/courses/cpp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/cpp/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 4 CS-Engineers (ET-4)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Good luck to you all!&lt;/p&gt;</description></item><item><title>C++</title><link>https://marcevrard.github.io/courses/cpp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/cpp/</guid><description>&lt;p&gt;&lt;em&gt;Université Paris-Sud — Year 4 CS-Engineers (ET-4)&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Practicals and project of the 2014–2015 Polytech’ Paris-Sud Et4 info class.
 The course files are no longer available online.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Audio Signal Processing</title><link>https://marcevrard.github.io/courses/audio-dsp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/audio-dsp/</guid><description>&lt;p&gt;&lt;em&gt;University of Paris-Sud — Year 5 CS-Engineers (ET-5)&lt;/em&gt;&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Audio Signal Processing</title><link>https://marcevrard.github.io/courses/audio-dsp/</link><pubDate>Mon, 01 Sep 2014 00:00:00 +0000</pubDate><guid>https://marcevrard.github.io/courses/audio-dsp/</guid><description>&lt;p&gt;&lt;em&gt;Université Paris-Sud — Year 5 CS-Engineers (ET-5)&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Lectures and practicals of the 2014–2015 Polytech’ Paris-Sud Et5 Audio signal processing class, written as IPython notebooks.
 The course files are no longer available online.&lt;/p&gt;</description></item></channel></rss>
